@@ -1,0 +1,37 @@
+.color {
+    display: inline-block;
+    border: 1px solid black;
+    width: 100px;
+    height: 100px;
+}
+
+#black {
+    background-color: black;
+}
+#red {
+    background-color: red;
+}
+#blue {
+    background-color: blue;
+}
+#green {
+    background-color: green;
+}
+.pixel {
+    display: inline-block;
+    border: 1px solid black;
+    margin: 0; 
+    width: 40px;
+    height: 40px;
+    padding: 0%;
+    font-size: 0;
+    background-color: white;
+}
+#pixel-board {
+    margin: 0;
+   font-size: 0;
+   display: inline-block;
+}
+#clear-board {
+    margin: 10px;
+}
